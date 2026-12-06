@@ -6,9 +6,9 @@
 <title>Dr. Wolfgang Boochs – Rechtsanwalt, Steuerberater, Mediator · Willich</title>
 <meta name="description" content="Kanzlei Dr. Wolfgang Boochs in Willich-Neersen: Steuerrecht und Steuerstrafrecht, Vereins- und Stiftungsrecht, Insolvenzrecht, Asyl- und Aufenthaltsrecht, Mediation. 33 Jahre Finanzverwaltung NRW, Beratung in 7 Sprachen.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Amiri:wght@400;700&family=Noto+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Amiri:wght@400;700&family=Noto+Sans+Arabic:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600&family=Tiro+Devanagari+Hindi&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LegalService","name":"Kanzlei Dr. Wolfgang Boochs","description":"Rechtsanwalt, Steuerberater und Mediator in Willich","url":"https://www.kanzlei-boochs.de/","telephone":"+49-2156-5156","faxNumber":"+49-2156-599283","email":"wolfgang-boochs@t-online.de","address":{"@type":"PostalAddress","streetAddress":"Pappelallee 15","postalCode":"47877","addressLocality":"Willich","addressRegion":"NRW","addressCountry":"DE"},"geo":{"@type":"GeoCoordinates","latitude":51.2489031,"longitude":6.484344},"openingHours":"Mo-Fr 08:30-17:30","priceRange":"€€","founder":{"@type":"Person","name":"Dr. Wolfgang Boochs","jobTitle":"Rechtsanwalt, Steuerberater, Mediator","honorificPrefix":"Dr. phil.","alumniOf":"Universität zu Köln","knowsLanguage":["de","en","es","it","pt","ar","id"]},"areaServed":["Willich","Neuss","Krefeld","Mönchengladbach","Düsseldorf","Kreis Viersen"],"knowsAbout":["Steuerrecht","Steuerstrafrecht","Insolvenzrecht","Vereinsrecht","Stiftungsrecht","Asylrecht","Mediation"]}
+{"@context":"https://schema.org","@type":"LegalService","name":"Kanzlei Dr. Wolfgang Boochs","description":"Rechtsanwalt, Steuerberater und Mediator in Willich","url":"https://www.kanzlei-boochs.de/","telephone":"+49-2156-5156","faxNumber":"+49-2156-599283","email":"wolfgang-boochs@t-online.de","address":{"@type":"PostalAddress","streetAddress":"Pappelallee 15","postalCode":"47877","addressLocality":"Willich","addressRegion":"NRW","addressCountry":"DE"},"geo":{"@type":"GeoCoordinates","latitude":51.2489031,"longitude":6.484344},"openingHours":"Mo-Fr 08:30-17:30","priceRange":"€€","founder":{"@type":"Person","name":"Dr. Wolfgang Boochs","jobTitle":"Rechtsanwalt, Steuerberater, Mediator","honorificPrefix":"Dr. phil.","alumniOf":"Universität zu Köln","knowsLanguage":["de","en","es","it","pt","ar","id"],"availableLanguage":["de","en","uk","ru","es","it","pt","ar","id","hi","ur"]},"areaServed":["Willich","Neuss","Krefeld","Mönchengladbach","Düsseldorf","Kreis Viersen"],"knowsAbout":["Steuerrecht","Steuerstrafrecht","Insolvenzrecht","Vereinsrecht","Stiftungsrecht","Asylrecht","Mediation"]}
 </script>
 <style>
   :root{
@@ -101,6 +101,7 @@
   .portrait .frame{background:#fff;padding:10px;border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.35)}
   .portrait img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:6px}
   .draft [dir="ltr"]{white-space:nowrap;unicode-bidi:isolate}
+  a[href^="tel:"],a[href^="mailto:"],.info dd:nth-of-type(3){direction:ltr;unicode-bidi:isolate}
   .portrait figcaption{margin-top:14px;text-align:center;font-family:var(--serif);font-size:1.3rem;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.4)}
   .portrait figcaption small{display:block;font-family:var(--sans);font-size:.76rem;color:#ffd9cf;margin-top:4px;text-shadow:none}
   .portrait .note{position:absolute;top:-10px;inset-inline-end:-10px;background:#333;color:#fff;font-size:.66rem;font-weight:bold;padding:4px 8px;letter-spacing:.05em;border-radius:3px;z-index:2}
@@ -200,6 +201,21 @@
   html[lang="ar"] .hero h1 em,html[lang="ar"] .about .quote{font-style:normal}
   html[lang="ar"] .eyebrow,html[lang="ar"] .brand small,html[lang="ar"] .tl time,html[lang="ar"] .portrait figcaption small{letter-spacing:0;text-transform:none}
   html[lang="ar"] .brand b{font-family:var(--serif)}
+  /* Hindi */
+  html[lang="hi"] body{font-family:"Noto Sans Devanagari",Arial,sans-serif;line-height:1.85}
+  html[lang="hi"] h1,html[lang="hi"] h2,html[lang="hi"] h3,html[lang="hi"] .about .quote,html[lang="hi"] .review p,html[lang="hi"] .portrait figcaption,html[lang="hi"] footer h4{font-family:"Tiro Devanagari Hindi","Noto Serif Devanagari",serif;line-height:1.35}
+  html[lang="hi"] .hero h1 em,html[lang="hi"] .about .quote{font-style:normal}
+  html[lang="hi"] .eyebrow{letter-spacing:.02em}
+  html[lang="hi"] .brand b,html[lang="hi"] .portrait figcaption{font-family:var(--serif)}
+  /* Urdu: Nastaliq, rechts nach links */
+  html[lang="ur"] body{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;line-height:2.15;font-size:15.5px}
+  html[lang="ur"] h1,html[lang="ur"] h2,html[lang="ur"] h3,html[lang="ur"] .about .quote,html[lang="ur"] .review p,html[lang="ur"] footer h4,html[lang="ur"] .trust b,html[lang="ur"] .card .num,html[lang="ur"] .book{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;line-height:1.9;font-weight:600}
+  html[lang="ur"] h1{font-size:clamp(1.8rem,4vw,2.9rem)}
+  html[lang="ur"] h2{font-size:clamp(1.5rem,2.8vw,2.1rem)}
+  html[lang="ur"] .hero h1 em,html[lang="ur"] .about .quote{font-style:normal}
+  html[lang="ur"] .eyebrow,html[lang="ur"] .brand small,html[lang="ur"] .tl time,html[lang="ur"] .portrait figcaption small{letter-spacing:0;text-transform:none}
+  html[lang="ur"] .brand b,html[lang="ur"] .portrait figcaption{font-family:var(--serif);line-height:1.2}
+  html[lang="ur"] .btn{line-height:1.9;padding-top:9px;padding-bottom:9px}
 </style>
 </head>
 <body>
@@ -222,6 +238,8 @@
       <button type="button" data-lang="pt" aria-pressed="false">PT</button>
       <button type="button" data-lang="ar" aria-pressed="false" lang="ar">AR</button>
       <button type="button" data-lang="id" aria-pressed="false">ID</button>
+      <button type="button" data-lang="hi" aria-pressed="false" lang="hi">HI</button>
+      <button type="button" data-lang="ur" aria-pressed="false" lang="ur">UR</button>
     </div>
   </div>
 </div>
@@ -597,7 +615,7 @@ document.querySelectorAll('[data-i18n]').forEach(el=>{DE[el.dataset.i18n]=el.inn
 function setLang(l){
   const dict = l==='de' ? DE : {...DE, ...(T[l]||{})};
   document.documentElement.lang = l;
-  document.documentElement.dir = (l==='ar') ? 'rtl' : 'ltr';
+  document.documentElement.dir = (l==='ar'||l==='ur') ? 'rtl' : 'ltr';
   document.querySelectorAll('[data-i18n]').forEach(el=>{ const v=dict[el.dataset.i18n]; if(v!==undefined) el.innerHTML=v; });
   document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed', String(b.dataset.lang===l)));
   try{localStorage.setItem('kb-lang',l);}catch(e){}
