@@ -6,188 +6,200 @@
 <title>Dr. Wolfgang Boochs – Rechtsanwalt, Steuerberater, Mediator · Willich</title>
 <meta name="description" content="Kanzlei Dr. Wolfgang Boochs in Willich-Neersen: Steuerrecht und Steuerstrafrecht, Vereins- und Stiftungsrecht, Insolvenzrecht, Asyl- und Aufenthaltsrecht, Mediation. 33 Jahre Finanzverwaltung NRW, Beratung in 7 Sprachen.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;500;600&family=Amiri:wght@400;700&family=Noto+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Amiri:wght@400;700&family=Noto+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"LegalService","name":"Kanzlei Dr. Wolfgang Boochs","description":"Rechtsanwalt, Steuerberater und Mediator in Willich","url":"https://www.kanzlei-boochs.de/","telephone":"+49-2156-5156","faxNumber":"+49-2156-599283","email":"wolfgang-boochs@t-online.de","address":{"@type":"PostalAddress","streetAddress":"Pappelallee 15","postalCode":"47877","addressLocality":"Willich","addressRegion":"NRW","addressCountry":"DE"},"geo":{"@type":"GeoCoordinates","latitude":51.2489031,"longitude":6.484344},"openingHours":"Mo-Fr 08:30-17:30","priceRange":"€€","founder":{"@type":"Person","name":"Dr. Wolfgang Boochs","jobTitle":"Rechtsanwalt, Steuerberater, Mediator","honorificPrefix":"Dr. phil.","alumniOf":"Universität zu Köln","knowsLanguage":["de","en","es","it","pt","ar","id"]},"areaServed":["Willich","Neuss","Krefeld","Mönchengladbach","Düsseldorf","Kreis Viersen"],"knowsAbout":["Steuerrecht","Steuerstrafrecht","Insolvenzrecht","Vereinsrecht","Stiftungsrecht","Asylrecht","Mediation"]}
 </script>
 <style>
   :root{
-    --navy:#15233b; --navy-2:#1d2f4f; --gold:#b8923a; --gold-2:#d4b067; --cream:#f7f4ee; --paper:#ffffff;
-    --ink:#1b1f27; --muted:#5a6170; --line:#e4e0d6; --shadow:0 14px 40px rgba(21,35,59,.10);
-    --bg:var(--cream); --card:var(--paper); --max:1140px; --r:6px;
+    /* Markenfarben der bestehenden Kanzlei-Website: Akzent #AC1700, Text #333, Flächen #F1F1F1 */
+    --red:#ac1700; --red-2:#c41a00; --red-d:#7e1100; --red-dd:#4d0a00; --rose:#ffd8cc;
+    --ink:#333333; --muted:#666666; --line:#e5e5e5; --soft:#f1f1f1; --paper:#ffffff;
+    --bg:var(--soft); --card:var(--paper); --shadow:0 6px 22px rgba(0,0,0,.10); --shadow-s:0 2px 8px rgba(0,0,0,.08);
+    --max:1140px; --r:10px;
+    --serif:"EB Garamond","Garamond","Times New Roman",Georgia,serif;
+    --sans:Arial,"Helvetica Neue",Helvetica,sans-serif;
   }
   @media (prefers-color-scheme: dark){
     :root:not([data-theme="light"]){
-      --bg:#0f1624; --card:#17213a; --ink:#eef0f4; --muted:#aab2c2; --line:#2a3650; --cream:#0f1624; --paper:#17213a;
-      --navy:#0b1220; --navy-2:#13203a; --shadow:0 14px 40px rgba(0,0,0,.4);
+      --ink:#ececec; --muted:#b5b5b5; --line:#3a3a3a; --soft:#1b1b1b; --paper:#252525; --bg:#1b1b1b; --card:#252525;
+      --red:#e0482a; --red-2:#ef5a3b; --shadow:0 6px 22px rgba(0,0,0,.45); --shadow-s:0 2px 8px rgba(0,0,0,.35);
     }
   }
   :root[data-theme="dark"]{
-    --bg:#0f1624; --card:#17213a; --ink:#eef0f4; --muted:#aab2c2; --line:#2a3650; --cream:#0f1624; --paper:#17213a;
-    --navy:#0b1220; --navy-2:#13203a; --shadow:0 14px 40px rgba(0,0,0,.4);
+    --ink:#ececec; --muted:#b5b5b5; --line:#3a3a3a; --soft:#1b1b1b; --paper:#252525; --bg:#1b1b1b; --card:#252525;
+    --red:#e0482a; --red-2:#ef5a3b; --shadow:0 6px 22px rgba(0,0,0,.45); --shadow-s:0 2px 8px rgba(0,0,0,.35);
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17.5px;line-height:1.65}
-  h1,h2,h3,.serif{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:600;line-height:1.15;margin:0 0 .45em;letter-spacing:.005em}
-  h1{font-size:clamp(2.4rem,5.2vw,4rem)}
-  h2{font-size:clamp(1.9rem,3.4vw,2.7rem)}
-  h3{font-size:1.45rem}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16.5px;line-height:1.7}
+  h1,h2,h3,.serif{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0 0 .45em;color:var(--ink)}
+  h1{font-size:clamp(2.3rem,5vw,3.7rem)}
+  h2{font-size:clamp(1.9rem,3.3vw,2.6rem)}
+  h3{font-size:1.4rem;font-weight:600}
   p{margin:0 0 1em}
-  a{color:var(--navy-2)}
+  a{color:var(--red);font-weight:bold}
+  a:hover{text-decoration:none}
   .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
-  .eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:.78rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
-  .eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
+  .eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:.78rem;font-weight:bold;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
+  .eyebrow::before{content:"";width:34px;height:2px;background:var(--red)}
   .muted{color:var(--muted)}
-  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:var(--r);font-weight:600;text-decoration:none;border:1px solid transparent;font-size:1rem;transition:background .15s,color .15s,transform .15s}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 24px;border-radius:999px;font-weight:bold;text-decoration:none;border:2px solid transparent;font-size:.98rem;font-family:var(--sans);transition:background .15s,color .15s,transform .15s,box-shadow .15s;cursor:pointer}
   .btn:active{transform:translateY(1px)}
-  .btn-gold{background:var(--gold);color:#fff;border-color:var(--gold)}
-  .btn-gold:hover{background:#a07f2f}
-  .btn-outline{border-color:var(--gold);color:var(--gold)}
-  .btn-outline:hover{background:var(--gold);color:#fff}
-  .btn-navy{background:var(--navy);color:#fff}
-  .btn-navy:hover{background:var(--navy-2)}
-  .draft{background:var(--gold);color:#fff;text-align:center;font-size:.82rem;padding:6px 16px;font-weight:600;letter-spacing:.03em}
+  .btn-gold{background:var(--red);color:#fff;border-color:var(--red);box-shadow:0 4px 14px rgba(172,23,0,.28)}
+  .btn-gold:hover{background:var(--red-d);border-color:var(--red-d)}
+  .btn-outline{border-color:var(--red);color:var(--red);background:transparent}
+  .btn-outline:hover{background:var(--red);color:#fff}
+  .btn-navy{background:var(--red);color:#fff}
+  .btn-navy:hover{background:var(--red-d)}
+  .draft{background:#333;color:#fff;text-align:center;font-size:.8rem;padding:6px 16px;font-weight:bold;letter-spacing:.02em}
   /* top bar */
-  .topbar{background:var(--navy);color:#cfd6e3;font-size:.86rem}
+  .topbar{background:var(--red-dd);color:#f3d6cf;font-size:.84rem}
   .topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:38px;flex-wrap:wrap}
-  .topbar a{color:#fff;text-decoration:none}
+  .topbar a{color:#fff;text-decoration:none;font-weight:bold}
   .topbar .l{display:flex;gap:22px;flex-wrap:wrap}
-  .lang{display:flex;gap:2px}
-  .lang button{background:transparent;border:1px solid transparent;color:#cfd6e3;font:inherit;font-size:.8rem;font-weight:600;padding:3px 8px;cursor:pointer;border-radius:3px;letter-spacing:.04em}
-  .lang button[aria-pressed="true"]{color:var(--navy);background:var(--gold-2);border-color:var(--gold-2)}
-  header.main{position:sticky;top:0;z-index:30;background:var(--card);border-bottom:1px solid var(--line);box-shadow:0 2px 12px rgba(21,35,59,.05)}
-  header.main .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:84px}
-  .brand{text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:14px}
-  .brand .mark{width:46px;height:46px;border:1.5px solid var(--gold);display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:1.3rem;color:var(--gold);border-radius:2px}
-  .brand b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.35rem;font-weight:600;line-height:1.1}
-  .brand small{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .lang{display:flex;gap:2px;flex-wrap:wrap}
+  .lang button{background:transparent;border:1px solid transparent;color:#f3d6cf;font:inherit;font-size:.78rem;font-weight:bold;padding:3px 7px;cursor:pointer;border-radius:3px;letter-spacing:.03em}
+  .lang button:hover{color:#fff;border-color:rgba(255,255,255,.35)}
+  .lang button[aria-pressed="true"]{color:var(--red-dd);background:#fff;border-color:#fff}
+  header.main{position:sticky;top:0;z-index:30;background:var(--card);border-bottom:3px solid var(--red);box-shadow:0 2px 12px rgba(0,0,0,.08)}
+  header.main .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:80px}
+  .brand{text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:14px;font-weight:normal}
+  .brand .mark{width:48px;height:48px;border-radius:50%;background:linear-gradient(160deg,var(--red-2),var(--red-d));display:grid;place-items:center;color:#fff;flex:none;box-shadow:var(--shadow-s)}
+  .brand .mark svg{width:30px;height:30px}
+  .brand b{display:block;font-family:var(--serif);font-size:1.45rem;font-weight:500;line-height:1.1;color:var(--ink)}
+  .brand small{display:block;font-size:.72rem;letter-spacing:.06em;color:var(--muted)}
   nav.menu{display:flex;gap:22px;order:3;width:100%;overflow-x:auto;padding:0 0 10px;margin-top:-6px;scrollbar-width:none;white-space:nowrap}
   nav.menu::-webkit-scrollbar{display:none}
-  nav.menu a{text-decoration:none;color:var(--ink);font-weight:500;font-size:.95rem;padding:6px 0;border-bottom:2px solid transparent}
-  nav.menu a:hover{border-color:var(--gold)}
+  nav.menu a{text-decoration:none;color:var(--ink);font-weight:bold;font-size:.9rem;padding:6px 0;border-bottom:2px solid transparent}
+  nav.menu a:hover{color:var(--red);border-color:var(--red)}
   header.main .wrap{flex-wrap:wrap}
-  @media(min-width:1024px){nav.menu{order:0;width:auto;overflow:visible;padding:0;margin:0;gap:28px}header.main .wrap{flex-wrap:nowrap}}
+  @media(min-width:1024px){nav.menu{order:0;width:auto;overflow:visible;padding:0;margin:0;gap:26px}header.main .wrap{flex-wrap:nowrap}}
   .topbar .hours,.topbar .mail{display:none}
   @media(min-width:640px){.topbar .mail{display:inline}}
   @media(min-width:960px){.topbar .hours{display:inline}}
   .hdr-cta{display:none}
   @media(min-width:700px){.hdr-cta{display:inline-flex}}
-  /* hero */
-  .hero{background:linear-gradient(180deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;position:relative;overflow:hidden}
-  .hero::after{content:"";position:absolute;inset:0;background:
-     radial-gradient(900px 400px at 85% 0%,rgba(212,176,103,.12),transparent 60%),
-     repeating-linear-gradient(135deg,transparent 0 38px,rgba(255,255,255,.025) 38px 39px);pointer-events:none}
-  .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr);gap:40px;padding:80px 20px 72px;align-items:center}
+  /* hero: rote Kopfzeile wie auf kanzlei-boochs.de */
+  .hero{background:radial-gradient(1200px 520px at 30% 40%,#c80d00 0%,#a50a00 45%,#7a0700 100%);color:#fff;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.18),transparent 30%,transparent 70%,rgba(0,0,0,.25));pointer-events:none}
+  .hero .scales{position:absolute;inset-inline-start:-40px;bottom:-30px;width:min(520px,70vw);opacity:.16;color:#000;pointer-events:none;filter:drop-shadow(0 6px 10px rgba(0,0,0,.4))}
+  .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr);gap:40px;padding:76px 20px 70px;align-items:center}
   .hero .wrap>*{min-width:0}
-  .hero h1{overflow-wrap:break-word;hyphens:auto}
-  @media(min-width:960px){.hero .wrap{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);padding:104px 20px 96px}}
-  .hero .eyebrow{color:var(--gold-2)}
-  .hero h1{color:#fff}
-  .hero h1 em{font-style:italic;color:var(--gold-2);font-weight:500}
-  .hero .lead{font-size:1.2rem;color:#d7dde9;max-width:60ch}
+  .hero h1{overflow-wrap:break-word;hyphens:auto;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.45)}
+  @media(min-width:960px){.hero .wrap{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);padding:72px 20px 70px}}
+  .hero .eyebrow{color:#ffe1d8}
+  .hero .eyebrow::before{background:#ffe1d8}
+  .hero h1 em{font-style:italic;color:var(--rose);font-weight:500}
+  .hero .lead{font-size:1.12rem;color:#ffe9e3;max-width:62ch}
   .hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
-  .hero .cta .btn-outline{color:#fff;border-color:rgba(255,255,255,.45)}
-  .hero .cta .btn-outline:hover{background:#fff;color:var(--navy)}
-  .portrait{justify-self:center;position:relative;width:min(300px,80vw)}
-  .portrait .frame{border:1px solid rgba(212,176,103,.6);padding:12px;background:rgba(255,255,255,.03)}
-  .portrait img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;filter:saturate(.9) contrast(1.02)}
-  .portrait figcaption{margin-top:12px;text-align:center;font-family:"Cormorant Garamond",serif;font-size:1.25rem;color:#fff}
-  .portrait figcaption small{display:block;font-family:"Source Sans 3",sans-serif;font-size:.78rem;color:#c3cbd9;letter-spacing:.1em;text-transform:uppercase;margin-top:4px}
-  .portrait .note{position:absolute;top:-10px;inset-inline-end:-10px;background:var(--gold);color:#fff;font-size:.68rem;font-weight:700;padding:4px 8px;letter-spacing:.06em;border-radius:3px}
+  .hero .cta .btn-gold{background:#fff;color:var(--red);border-color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+  .hero .cta .btn-gold:hover{background:#ffe9e3;border-color:#ffe9e3}
+  .hero .cta .btn-outline{color:#fff;border-color:rgba(255,255,255,.7)}
+  .hero .cta .btn-outline:hover{background:#fff;color:var(--red)}
+  .portrait{justify-self:center;position:relative;width:min(255px,72vw)}
+  .portrait .frame{background:#fff;padding:10px;border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+  .portrait img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:6px}
+  .draft [dir="ltr"]{white-space:nowrap;unicode-bidi:isolate}
+  .portrait figcaption{margin-top:14px;text-align:center;font-family:var(--serif);font-size:1.3rem;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.4)}
+  .portrait figcaption small{display:block;font-family:var(--sans);font-size:.76rem;color:#ffd9cf;margin-top:4px;text-shadow:none}
+  .portrait .note{position:absolute;top:-10px;inset-inline-end:-10px;background:#333;color:#fff;font-size:.66rem;font-weight:bold;padding:4px 8px;letter-spacing:.05em;border-radius:3px;z-index:2}
   /* trust */
-  .trust{background:var(--card);border-bottom:1px solid var(--line)}
+  .trust{background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow-s);position:relative;z-index:2}
   .trust .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:0}
   @media(min-width:760px){.trust .wrap{grid-template-columns:repeat(5,1fr)}}
-  .trust div{padding:26px 16px;text-align:center;border-right:1px solid var(--line)}
-  .trust div:last-child{border-right:0}
-  .trust b{display:block;font-family:"Cormorant Garamond",serif;font-size:2.1rem;color:var(--navy-2);line-height:1}
-  .trust span{font-size:.85rem;color:var(--muted)}
+  .trust div{padding:24px 14px;text-align:center;border-inline-end:1px solid var(--line)}
+  .trust div:last-child{border-inline-end:0}
+  .trust b{display:block;font-family:var(--serif);font-size:2.2rem;font-weight:500;color:var(--red);line-height:1}
+  .trust span{font-size:.82rem;color:var(--muted)}
   /* sections */
-  section{padding:88px 0}
+  section{padding:84px 0}
   section.paper{background:var(--card)}
-  .sec-head{max-width:70ch;margin-bottom:44px}
-  .sec-head p{color:var(--muted);font-size:1.08rem}
+  .sec-head{max-width:70ch;margin-bottom:42px}
+  .sec-head p{color:var(--muted);font-size:1.05rem}
   .center{text-align:center;margin-left:auto;margin-right:auto}
   .center .eyebrow{justify-content:center}
   .center .eyebrow::before{display:none}
-  .grid{display:grid;gap:24px}
+  .grid{display:grid;gap:22px}
   @media(min-width:700px){.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}}
-  .card{background:var(--card);border:1px solid var(--line);padding:32px 30px;border-radius:var(--r);position:relative;transition:transform .2s,box-shadow .2s}
-  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
-  .card .num{font-family:"Cormorant Garamond",serif;font-size:2.2rem;color:var(--gold);line-height:1;margin-bottom:10px}
+  .card{background:var(--card);border:1px solid var(--line);padding:30px 28px;border-radius:var(--r);position:relative;box-shadow:var(--shadow-s);transition:transform .2s,box-shadow .2s,border-color .2s}
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#d9c9c4}
+  section.paper .card{background:var(--soft)}
+  .card .num{width:52px;height:52px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-size:1.4rem;line-height:1;margin-bottom:16px;box-shadow:0 4px 12px rgba(172,23,0,.25)}
   .card h3{margin-bottom:.4em}
   .card p{color:var(--muted);margin:0}
-  .card ul{margin:12px 0 0;padding-left:1.1em;color:var(--muted);font-size:.95rem}
+  .card ul{margin:12px 0 0;padding-inline-start:1.1em;color:var(--muted);font-size:.93rem}
   .card ul li{margin:4px 0}
-  .card .more{display:inline-block;margin-top:16px;color:var(--gold);font-weight:600;text-decoration:none;font-size:.95rem}
+  .card ul li::marker{color:var(--red)}
+  .card .more{display:inline-block;margin-top:16px;color:var(--red);font-weight:bold;text-decoration:none;font-size:.95rem}
   .card .more::after{content:" →"}
   /* about */
   .about{display:grid;gap:40px;align-items:start}
   @media(min-width:960px){.about{grid-template-columns:.95fr 1.05fr}}
-  .about .quote{font-family:"Cormorant Garamond",serif;font-size:1.55rem;font-style:italic;color:var(--navy-2);border-inline-start:3px solid var(--gold);padding-inline-start:20px;margin:0 0 24px}
-  .tl{list-style:none;margin:0;padding:0;border-inline-start:1px solid var(--line)}
+  .about .quote{font-family:var(--serif);font-size:1.6rem;font-style:italic;color:var(--red-d);border-inline-start:4px solid var(--red);padding-inline-start:20px;margin:0 0 24px}
+  .tl{list-style:none;margin:0;padding:0;border-inline-start:2px solid var(--line)}
   .tl li{position:relative;padding:0 0 22px;padding-inline-start:26px}
-  .tl li::before{content:"";position:absolute;inset-inline-start:-5px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--gold)}
-  .tl time{font-weight:600;color:var(--navy-2);font-size:.9rem;letter-spacing:.04em}
+  .tl li::before{content:"";position:absolute;inset-inline-start:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--red);box-shadow:0 0 0 3px var(--bg)}
+  .tl time{font-weight:bold;color:var(--red);font-size:.9rem}
   .tl p{margin:2px 0 0;color:var(--muted)}
   .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-  .chips span{border:1px solid var(--line);background:var(--card);padding:6px 12px;font-size:.88rem;border-radius:3px}
+  .chips span{border:1px solid var(--line);background:var(--card);padding:6px 14px;font-size:.86rem;border-radius:999px}
   .books{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-top:12px}
-  .book{background:var(--navy);color:#fff;padding:18px 14px;min-height:150px;display:flex;flex-direction:column;justify-content:flex-end;border-inline-start:6px solid var(--gold);font-family:"Cormorant Garamond",serif;font-size:1.05rem;line-height:1.2;border-radius:2px}
-  .book small{font-family:"Source Sans 3",sans-serif;font-size:.72rem;color:#c3cbd9;margin-top:6px;letter-spacing:.06em}
+  .book{background:linear-gradient(160deg,var(--red-2),var(--red-d));color:#fff;padding:18px 14px;min-height:150px;display:flex;flex-direction:column;justify-content:flex-end;border-inline-start:6px solid #333;font-family:var(--serif);font-size:1.08rem;line-height:1.2;border-radius:3px 8px 8px 3px;box-shadow:var(--shadow-s)}
+  .book small{font-family:var(--sans);font-size:.7rem;color:#ffd9cf;margin-top:6px}
   /* steps */
   .steps{counter-reset:s}
-  .steps .card::before{counter-increment:s;content:counter(s,decimal-leading-zero);position:absolute;top:18px;inset-inline-end:22px;font-family:"Cormorant Garamond",serif;font-size:2.6rem;color:var(--line);line-height:1}
+  .steps .card::before{counter-increment:s;content:counter(s,decimal-leading-zero);position:absolute;top:16px;inset-inline-end:20px;font-family:var(--serif);font-size:2.6rem;color:#f0d9d3;line-height:1}
   /* partners & downloads */
   .plist{display:grid;gap:16px}
   @media(min-width:700px){.plist{grid-template-columns:repeat(3,1fr)}}
-  .plist .card{padding:24px}
-  .plist .card b{display:block;font-size:1.05rem}
-  .dl{display:flex;gap:14px;align-items:center;padding:16px 18px;border:1px solid var(--line);background:var(--card);text-decoration:none;color:var(--ink);border-radius:var(--r)}
-  .dl:hover{border-color:var(--gold)}
-  .dl .ic{width:40px;height:48px;border:1.5px solid var(--gold);border-radius:3px;display:grid;place-items:center;font-size:.65rem;font-weight:700;color:var(--gold);flex:none}
+  .plist .card{padding:22px}
+  .plist .card b{display:block;font-size:1.02rem}
+  .dl{display:flex;gap:14px;align-items:center;padding:16px 18px;border:1px solid var(--line);background:var(--card);text-decoration:none;color:var(--ink);border-radius:var(--r);box-shadow:var(--shadow-s);font-weight:normal}
+  .dl:hover{border-color:var(--red)}
+  .dl .ic{width:40px;height:48px;background:var(--red);border-radius:4px;display:grid;place-items:center;font-size:.65rem;font-weight:bold;color:#fff;flex:none}
+  .dl b{color:var(--ink)}
   .dl small{display:block;color:var(--muted)}
   /* review */
-  .review{background:var(--navy);color:#fff;text-align:center;padding:64px 0}
-  .review .stars{color:var(--gold-2);font-size:1.4rem;letter-spacing:4px}
-  .review p{max-width:60ch;margin:14px auto;font-family:"Cormorant Garamond",serif;font-size:1.5rem;font-style:italic;color:#e6eaf2}
-  .review small{color:#b9c2d3}
+  .review{background:linear-gradient(135deg,#b30f00,#7a0700);color:#fff;text-align:center;padding:60px 0}
+  .review .stars{color:#ffd24a;font-size:1.5rem;letter-spacing:4px}
+  .review p{max-width:62ch;margin:14px auto;font-family:var(--serif);font-size:1.55rem;color:#fff}
+  .review small{color:#ffd9cf}
+  .review a{color:#fff}
   /* contact */
   .contact{display:grid;gap:32px}
   @media(min-width:960px){.contact{grid-template-columns:.9fr 1.1fr}}
   .info dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin:0 0 22px}
-  .info dt{font-weight:600;color:var(--navy-2)}
-  .info dd{margin:0;color:var(--muted)}
+  .info dt{font-weight:bold;color:var(--red)}
+  .info dd{margin:0;color:var(--ink)}
   .map{aspect-ratio:16/9;border:1px solid var(--line);border-radius:var(--r);background:
       linear-gradient(var(--line) 1px,transparent 1px) 0 0/40px 40px,
-      linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/40px 40px,var(--card);display:grid;place-items:center;text-align:center;padding:20px}
-  .map a{font-weight:600}
-  form{background:var(--card);border:1px solid var(--line);padding:32px;border-radius:var(--r);display:grid;gap:16px}
+      linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/40px 40px,var(--soft);display:grid;place-items:center;text-align:center;padding:20px}
+  form{background:var(--soft);border:1px solid var(--line);padding:30px;border-radius:var(--r);display:grid;gap:16px;box-shadow:var(--shadow-s)}
   .row{display:grid;gap:16px}
   @media(min-width:600px){.row{grid-template-columns:1fr 1fr}}
-  label{display:block;font-size:.88rem;font-weight:600;margin-bottom:6px;color:var(--navy-2)}
-  input,select,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);font:inherit}
-  input:focus,select:focus,textarea:focus{outline:2px solid var(--gold-2);outline-offset:1px;border-color:var(--gold)}
+  label{display:block;font-size:.86rem;font-weight:bold;margin-bottom:6px;color:var(--ink)}
+  input,select,textarea{width:100%;padding:11px 13px;border:1px solid #cfcfcf;border-radius:6px;background:var(--card);color:var(--ink);font:inherit}
+  input:focus,select:focus,textarea:focus{outline:2px solid rgba(172,23,0,.35);outline-offset:1px;border-color:var(--red)}
   textarea{min-height:130px;resize:vertical}
-  .consent{display:flex;gap:10px;align-items:flex-start;font-size:.88rem;color:var(--muted)}
-  .consent input{width:auto;margin-top:5px}
-  footer{background:var(--navy);color:#b9c2d3;padding:56px 0 28px;font-size:.92rem}
-  footer .cols{display:grid;gap:28px;margin-bottom:36px}
+  .consent{display:flex;gap:10px;align-items:flex-start;font-size:.86rem;color:var(--muted);font-weight:normal}
+  .consent input{width:auto;margin-top:5px;accent-color:var(--red)}
+  footer{background:#2b2b2b;color:#c9c9c9;padding:0 0 26px;font-size:.9rem;border-top:6px solid var(--red)}
+  footer .cols{display:grid;gap:28px;margin-bottom:34px;padding-top:52px}
   @media(min-width:760px){footer .cols{grid-template-columns:1.3fr 1fr 1fr 1fr}}
-  footer h4{color:#fff;font-family:"Cormorant Garamond",serif;font-size:1.25rem;margin:0 0 12px;font-weight:600}
-  footer a{color:#e6eaf2;text-decoration:none}
-  footer a:hover{color:var(--gold-2)}
+  footer h4{color:#fff;font-family:var(--serif);font-size:1.3rem;margin:0 0 12px;font-weight:500}
+  footer a{color:#f0f0f0;text-decoration:none;font-weight:normal}
+  footer a:hover{color:#ff8a70}
   footer ul{list-style:none;margin:0;padding:0}
   footer li{margin:6px 0}
-  footer .bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.84rem}
+  footer .bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.82rem}
   .reveal{will-change:opacity,transform}
   /* Arabisch / RTL */
-  html[lang="ar"] body{font-family:"Noto Sans Arabic","Source Sans 3",system-ui,sans-serif;line-height:1.85}
+  html[lang="ar"] body{font-family:"Noto Sans Arabic",Arial,sans-serif;line-height:1.85}
   html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="ar"] .serif,html[lang="ar"] .brand b,html[lang="ar"] .portrait figcaption,html[lang="ar"] .about .quote,html[lang="ar"] .review p,html[lang="ar"] .trust b,html[lang="ar"] .card .num,html[lang="ar"] .book,html[lang="ar"] footer h4{font-family:"Amiri","Noto Naskh Arabic",serif}
-  html[lang="ar"] .hero h1 em,html[lang="ar"] .about .quote,html[lang="ar"] .review p{font-style:normal}
-  html[lang="ar"] .eyebrow,html[lang="ar"] .brand small,html[lang="ar"] .tl time,html[lang="ar"] .portrait figcaption small,html[lang="ar"] .pill{letter-spacing:0;text-transform:none}
-  html[lang="ar"] .brand .mark{font-family:"Cormorant Garamond",serif}
+  html[lang="ar"] .hero h1 em,html[lang="ar"] .about .quote{font-style:normal}
+  html[lang="ar"] .eyebrow,html[lang="ar"] .brand small,html[lang="ar"] .tl time,html[lang="ar"] .portrait figcaption small{letter-spacing:0;text-transform:none}
+  html[lang="ar"] .brand b{font-family:var(--serif)}
 </style>
 </head>
 <body>
@@ -217,7 +229,7 @@
 <header class="main">
   <div class="wrap">
     <a class="brand" href="#top">
-      <span class="mark">B</span>
+      <span class="mark"><svg viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><path d="M31 6h2v6h-2z"/><circle cx="32" cy="6" r="3"/><path d="M12 15h40v2.5H12z"/><path d="M30.5 13h3v38h-3z"/><path d="M22 51h20l3 5H19z"/><path d="M14 17.5 6 34h2.6L14 22.6 19.4 34H22zM50 17.5 42 34h2.6L50 22.6 55.4 34H58z"/><path d="M4 34h16a8 5 0 0 1-16 0zM44 34h16a8 5 0 0 1-16 0z"/></svg></span>
       <span><b>Dr. Wolfgang Boochs</b><small data-i18n="brand.sub">Rechtsanwalt · Steuerberater · Mediator</small></span>
     </a>
     <nav class="menu">
@@ -234,19 +246,19 @@
 
 <main id="top">
   <section class="hero">
+    <div class="scales" aria-hidden="true"><svg viewBox="0 0 64 64" fill="currentColor" ><path d="M31 6h2v6h-2z"/><circle cx="32" cy="6" r="3"/><path d="M12 15h40v2.5H12z"/><path d="M30.5 13h3v38h-3z"/><path d="M22 51h20l3 5H19z"/><path d="M14 17.5 6 34h2.6L14 22.6 19.4 34H22zM50 17.5 42 34h2.6L50 22.6 55.4 34H58z"/><path d="M4 34h16a8 5 0 0 1-16 0zM44 34h16a8 5 0 0 1-16 0z"/></svg></div>
     <div class="wrap">
       <div>
-        <div class="eyebrow" data-i18n="hero.eyebrow">Kanzlei in Willich-Neersen · seit 2008</div>
+        <div class="eyebrow" data-i18n="hero.eyebrow">Rechtsberatung Willich · Steuerberatung Neuss</div>
         <h1 data-i18n="hero.title">Steuerrecht, Vereine und Stiftungen, Aufenthalt – <em>mit der Erfahrung von 33 Jahren Finanzverwaltung.</em></h1>
-        <p class="lead" data-i18n="hero.lead">Als ehemaliger Regierungsdirektor der Finanzverwaltung NRW kenne ich beide Seiten des Schreibtischs. Ich vertrete Unternehmer, Vereine, Stiftungen und Privatpersonen gegenüber Finanzamt, Gerichten und Behörden – persönlich, diskret und in sieben Sprachen.</p>
+        <p class="lead" data-i18n="hero.lead">Sie suchen einen Anwalt oder Steuerberater, der Sie präventiv, effektiv und damit kostensparend berät und in Verhandlungen und vor Gericht engagiert vertritt? Als ehemaliger Regierungsdirektor der Finanzverwaltung NRW kenne ich beide Seiten des Schreibtischs – und berate Sie persönlich, diskret und in sieben Sprachen.</p>
         <div class="cta">
           <a class="btn btn-gold" href="#kontakt" data-i18n="cta.first">Erstgespräch anfragen</a>
           <a class="btn btn-outline" href="#leistungen" data-i18n="cta.services">Rechtsgebiete ansehen</a>
         </div>
       </div>
       <figure class="portrait reveal">
-        <span class="note" data-i18n="hero.photonote">PLATZHALTER-FOTO</span>
-        <div class="frame"><img src="boochs.jpg" alt="Dr. Wolfgang Boochs" width="195" height="293"></div>
+        <div class="frame"><img src="boochs.jpg?v=2" alt="Dr. Wolfgang Boochs" width="780" height="1172"></div>
         <figcaption>Dr. phil. Wolfgang Boochs<small data-i18n="hero.caption">Rechtsanwalt · Steuerberater · Mediator · Regierungsdirektor a. D.</small></figcaption>
       </figure>
     </div>
@@ -295,7 +307,7 @@
           <ul><li data-i18n="sv.4.l1">Geschäftsführerhaftung</li><li data-i18n="sv.4.l2">Anfechtung, Gläubigerausschuss</li><li data-i18n="sv.4.l3">Steuern in der Insolvenz</li></ul>
         </article>
         <article class="card reveal">
-          <div class="num">🌍</div>
+          <div class="num"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg></div>
           <h3 data-i18n="sv.5.t">International: Ukraine, Ägypten, arabische Staaten</h3>
           <p data-i18n="sv.5.p">Firmengründung in Deutschland, Doppelbesteuerung, Investitionen in Ägypten, islamkonforme Finanzierung – mit Kooperationspartnern in Köln und Kairo.</p>
           <ul><li data-i18n="sv.5.l1">Unternehmensgründung für Zuwanderer</li><li data-i18n="sv.5.l2">DBA Deutschland–Ägypten / Ukraine</li><li data-i18n="sv.5.l3">Deutsch-arabische Rechtsberatung</li></ul>
@@ -376,8 +388,8 @@
   <div class="review">
     <div class="wrap reveal">
       <div class="stars">★★★★★</div>
-      <p data-i18n="rv.text">„Kompetent, geduldig und menschlich – Herr Dr. Boochs hat unser Verfahren mit großer Sorgfalt begleitet.“</p>
-      <small data-i18n="rv.src">Google-Bewertungen: 5,0 von 5 Sternen · Platzhalter-Zitat, wird durch freigegebene Originalbewertungen ersetzt</small>
+      <p data-i18n="rv.text">Mandanten bewerten die Kanzlei bei Google mit 5,0 von 5 Sternen.</p>
+      <small data-i18n="rv.src">Persönliche Betreuung, Termine nach Vereinbarung – auf Wunsch auch bei Ihnen zu Hause.</small>
     </div>
   </div>
 
@@ -453,7 +465,7 @@
     <div class="cols">
       <div>
         <h4>Dr. Wolfgang Boochs</h4>
-        <p data-i18n="ft.about">Rechtsanwalt, Steuerberater und Mediator in Willich-Neersen. Mitglied der Rechtsanwaltskammer Düsseldorf und der Steuerberaterkammer Düsseldorf.</p>
+        <p data-i18n="ft.about">Rechtsanwalt, Steuerberater und Mediator in Willich-Neersen. Zuständige Kammer: Rechtsanwaltskammer Düsseldorf.</p>
         <p>Pappelallee 15 · 47877 Willich<br>02156 5156 · wolfgang-boochs@t-online.de</p>
       </div>
       <div><h4 data-i18n="nav.services">Rechtsgebiete</h4><ul>
@@ -487,9 +499,9 @@ en:{
  "top.hours":"Mon–Fri 8:30–17:30 · appointments by arrangement · home visits possible",
  "brand.sub":"Attorney · Tax Advisor · Mediator","nav.services":"Practice areas","nav.clients":"Clients","nav.about":"About","nav.process":"How we work","nav.knowledge":"Insights","nav.contact":"Contact",
  "cta.appointment":"Book an appointment","cta.first":"Request a first consultation","cta.services":"View practice areas",
- "hero.eyebrow":"Law firm in Willich-Neersen · since 2008",
+ "hero.eyebrow":"Legal advice in Willich · Tax advice in Neuss",
  "hero.title":"Tax law, associations and foundations, residence – <em>with 33 years of experience inside the tax administration.</em>",
- "hero.lead":"As a former senior director of the North Rhine-Westphalia tax administration I know both sides of the desk. I represent entrepreneurs, associations, foundations and private clients before the tax office, courts and authorities – personally, discreetly and in seven languages.",
+ "hero.lead":"Looking for a lawyer or tax advisor who advises you preventively, effectively and therefore cost-efficiently – and represents you with commitment in negotiations and in court? As a former senior director of the NRW tax administration I know both sides of the desk, and I advise you personally, discreetly and in seven languages.",
  "hero.photonote":"PLACEHOLDER PHOTO","hero.caption":"Attorney · Tax Advisor · Mediator · Senior Director (ret.)",
  "t1":"years in the NRW tax administration","t2":"publications and books","t3":"consultation languages","t4":"Google rating","t5":"firm founded in Willich",
  "sv.eyebrow":"Practice areas","sv.title":"Clear focus instead of a bit of everything","sv.lead":"Every case receives the attention it deserves. My focus lies where legal and tax questions intersect.",
@@ -507,21 +519,21 @@ en:{
  "ab.lang":"Consultation languages","tl.1":"Second state examination; entry into the senior service of the NRW tax administration","tl.2":"Doctorate (Dr. phil.) in Egyptology, University of Cologne","tl.3":"Completion of mediation training, FernUniversität Hagen","tl.4":"Retirement from the tax administration as senior director (Neuss I tax office)","tl.5":"Visiting professorship at the Academy of the State Tax Service of Ukraine, Irpin; appointed honorary professor. Opening of the firm in Willich","tl.6":"JU-Star of the Junge Union Willich for commitment to refugee children and young people",
  "ab.books":"Selected publications","bk.3":"Co-author",
  "pr.eyebrow":"How we work together","pr.title":"Four steps to a solution","pr.1.t":"Contact","pr.1.p":"Phone, form or e-mail. You briefly describe your matter, I reply within one working day.","pr.2.t":"First consultation","pr.2.p":"At the office, at your home or by video. We clarify facts, deadlines and prospects.","pr.3.t":"Strategy &amp; fees","pr.3.p":"You receive a clear recommendation and a transparent fee overview under RVG, StBVV or by agreement.","pr.4.t":"Representation","pr.4.p":"I handle all correspondence with the tax office, authorities and courts – you stay informed at all times.",
- "rv.text":"“Competent, patient and humane – Dr. Boochs guided our proceedings with great care.”","rv.src":"Google reviews: 5.0 of 5 stars · placeholder quote, to be replaced by approved original reviews",
+ "rv.text":"Clients rate the firm 5.0 out of 5 stars on Google.","rv.src":"Personal service, appointments by arrangement – home visits on request.",
  "kn.eyebrow":"Insights","kn.title":"Articles and guides to download","kn.lead":"Excerpts from more than 100 publications in NWB, DStR, IWB, IStR and KTS – prepared for clients.","kn.1":"Taxation of doctors and medical practices","kn.2":"Taxation of retirement and nursing homes","kn.3":"Company, investment and tax law in Egypt",
  "pa.title":"Cooperation partners","pa.1":"Tax advisors, Neuss · joint practice for ongoing tax advisory","pa.2":"Willich · employment, tenancy and social law","pa.3":"Cologne / Cairo · German-Arabic legal advice",
  "ct.eyebrow":"Contact","ct.title":"Let's talk about your matter","ct.addr":"Address","ct.tel":"Phone","ct.hours":"Hours","ct.hours.v":"Mon–Fri 8:30–17:30, appointments by arrangement. Home visits in Willich, Neuss, Krefeld and Mönchengladbach possible.","ct.map":"Map","ct.route":"Plan route in Google Maps →","ct.mapnote":"The map loads only after your consent (privacy).",
  "f.name":"Name","f.tel":"Phone","f.mail":"E-mail","f.topic":"Practice area","f.o1":"Tax law / tax criminal law","f.o2":"Association / foundation / charitable status","f.o3":"Asylum / residence","f.o4":"Insolvency","f.o5":"Tax advisory","f.o6":"Mediation","f.o7":"Other","f.msg":"Your matter","f.file":"Documents (optional, PDF/JPG)","f.consent":"I agree that my details are stored to process my enquiry. See the privacy policy. A mandate is only established by express agreement.","f.send":"Send enquiry","f.note":"Reply usually within one working day.",
- "ft.about":"Attorney, tax advisor and mediator in Willich-Neersen. Member of the Düsseldorf Bar Association and the Düsseldorf Chamber of Tax Advisors.","ft.l1":"Tax law &amp; tax criminal law","ft.l2":"Associations &amp; foundations","ft.l3":"Asylum &amp; residence law","ft.l4":"Insolvency law","ft.l5":"Mediation","ft.firm":"Firm","ft.legal":"Legal","ft.privacy":"Privacy policy","ft.vsbg":"Notice under § 36 VSBG: no participation in dispute resolution before a consumer arbitration board","ft.made":"Design proposal: <a href=\"https://d-bridge.eu\">D-Bridge e.V.</a> · info@d-bridge.eu · +49 176 84918760"
+ "ft.about":"Attorney, tax advisor and mediator in Willich-Neersen. Supervising body: Düsseldorf Bar Association.","ft.l1":"Tax law &amp; tax criminal law","ft.l2":"Associations &amp; foundations","ft.l3":"Asylum &amp; residence law","ft.l4":"Insolvency law","ft.l5":"Mediation","ft.firm":"Firm","ft.legal":"Legal","ft.privacy":"Privacy policy","ft.vsbg":"Notice under § 36 VSBG: no participation in dispute resolution before a consumer arbitration board","ft.made":"Design proposal: <a href=\"https://d-bridge.eu\">D-Bridge e.V.</a> · info@d-bridge.eu · +49 176 84918760"
 },
 uk:{
  "draft":"ЧЕРНЕТКА · Пропозиція оновлення сайту kanzlei-boochs.de · підготовлено D-Bridge e.V. · тексти та фото узгоджуються з канцелярією",
  "top.hours":"Пн–Пт 8:30–17:30 · прийом за домовленістю · можливі виїзди додому",
  "brand.sub":"Адвокат · Податковий консультант · Медіатор","nav.services":"Галузі права","nav.clients":"Для кого","nav.about":"Про мене","nav.process":"Як ми працюємо","nav.knowledge":"Знання","nav.contact":"Контакт",
  "cta.appointment":"Записатися на прийом","cta.first":"Запросити першу консультацію","cta.services":"Переглянути галузі права",
- "hero.eyebrow":"Канцелярія у Вілліх-Неерзені · з 2008 року",
+ "hero.eyebrow":"Юридичні консультації у Вілліху · податкові консультації в Нойсі",
  "hero.title":"Податкове право, об’єднання та фонди, право перебування – <em>з досвідом 33 років роботи в податковій адміністрації.</em>",
- "hero.lead":"Як колишній урядовий директор податкової адміністрації Північного Рейну-Вестфалії я знаю обидва боки столу. Я представляю підприємців, об’єднання, фонди та приватних осіб перед податковою, судами й відомствами – особисто, конфіденційно та сімома мовами.",
+ "hero.lead":"Шукаєте адвоката чи податкового консультанта, який консультує превентивно, ефективно, а отже економно, і віддано захищає вас на переговорах та в суді? Як колишній урядовий директор податкової адміністрації NRW я знаю обидва боки столу – і консультую особисто, конфіденційно та сімома мовами.",
  "hero.photonote":"ФОТО-ЗАГЛУШКА","hero.caption":"Адвокат · Податковий консультант · Медіатор · Урядовий директор у відставці",
  "t1":"роки в податковій адміністрації NRW","t2":"фахових публікацій і книг","t3":"мов консультування","t4":"рейтинг Google","t5":"рік заснування канцелярії у Вілліху",
  "sv.eyebrow":"Галузі права","sv.title":"Чіткі спеціалізації замість «усього потроху»","sv.lead":"Кожна справа отримує належну увагу. Мої спеціалізації – там, де юридичні та податкові питання переплітаються.",
@@ -539,21 +551,21 @@ uk:{
  "ab.lang":"Мови консультування","tl.1":"Другий державний іспит; вступ на вищу службу податкової адміністрації NRW","tl.2":"Докторський ступінь (Dr. phil.) з єгиптології, Кельнський університет","tl.3":"Завершення підготовки медіатора, FernUniversität Hagen","tl.4":"Вихід на пенсію з посади урядового директора (податкова інспекція Нойс I)","tl.5":"Гостьова професура в Академії державної податкової служби України, Ірпінь; звання почесного професора. Відкриття канцелярії у Вілліху","tl.6":"Премія JU-Star Молодого союзу Вілліха за підтримку дітей і молоді з числа біженців",
  "ab.books":"Вибрані публікації","bk.3":"Співавтор",
  "pr.eyebrow":"Як ми працюємо","pr.title":"Чотири кроки до рішення","pr.1.t":"Контакт","pr.1.p":"Телефон, форма або e-mail. Ви коротко описуєте справу, я відповідаю протягом робочого дня.","pr.2.t":"Перша консультація","pr.2.p":"У канцелярії, у вас вдома або по відео. З’ясовуємо обставини, строки та шанси.","pr.3.t":"Стратегія та вартість","pr.3.p":"Ви отримуєте чітку рекомендацію та прозорий розрахунок вартості за RVG, StBVV або за домовленістю.","pr.4.t":"Представництво","pr.4.p":"Я беру на себе листування з податковою, відомствами та судами – ви завжди в курсі.",
- "rv.text":"«Компетентно, терпляче й по-людськи – д-р Бокс супроводжував нашу справу з великою ретельністю».","rv.src":"Відгуки Google: 5,0 з 5 зірок · цитата-заглушка, буде замінена на погоджені оригінальні відгуки",
+ "rv.text":"Клієнти оцінюють канцелярію в Google на 5,0 з 5 зірок.","rv.src":"Особистий супровід, прийом за домовленістю – за бажанням і у вас вдома.",
  "kn.eyebrow":"Знання","kn.title":"Фахові статті та посібники для завантаження","kn.lead":"Витяги з понад 100 публікацій у NWB, DStR, IWB, IStR та KTS – підготовлені для клієнтів.","kn.1":"Оподаткування лікарів і лікарських практик","kn.2":"Оподаткування будинків престарілих і догляду","kn.3":"Корпоративне, інвестиційне та податкове право Єгипту",
  "pa.title":"Партнери","pa.1":"Податкові консультанти, Нойс · спільна практика для поточного консультування","pa.2":"Вілліх · трудове, житлове та соціальне право","pa.3":"Кельн / Каїр · німецько-арабська правова допомога",
  "ct.eyebrow":"Контакт","ct.title":"Поговорімо про вашу справу","ct.addr":"Адреса","ct.tel":"Телефон","ct.hours":"Години","ct.hours.v":"Пн–Пт 8:30–17:30, прийом за домовленістю. Можливі виїзди додому у Вілліх, Нойс, Крефельд і Менхенгладбах.","ct.map":"Карта","ct.route":"Прокласти маршрут у Google Maps →","ct.mapnote":"Карта завантажується лише після вашої згоди (захист даних).",
  "f.name":"Ім’я","f.tel":"Телефон","f.mail":"E-mail","f.topic":"Галузь права","f.o1":"Податкове / податково-кримінальне право","f.o2":"Об’єднання / фонд / неприбутковість","f.o3":"Притулок / перебування","f.o4":"Неплатоспроможність","f.o5":"Податкове консультування","f.o6":"Медіація","f.o7":"Інше","f.msg":"Ваша справа","f.file":"Документи (за бажанням, PDF/JPG)","f.consent":"Я погоджуюся на збереження моїх даних для обробки запиту. Див. політику конфіденційності. Доручення виникає лише за окремою домовленістю.","f.send":"Надіслати запит","f.note":"Відповідь зазвичай протягом робочого дня.",
- "ft.about":"Адвокат, податковий консультант і медіатор у Вілліх-Неерзені. Член Адвокатської палати Дюссельдорфа та Палати податкових консультантів Дюссельдорфа.","ft.l1":"Податкове та податково-кримінальне право","ft.l2":"Право об’єднань і фондів","ft.l3":"Притулок та перебування","ft.l4":"Право неплатоспроможності","ft.l5":"Медіація","ft.firm":"Канцелярія","ft.legal":"Правова інформація","ft.privacy":"Політика конфіденційності","ft.vsbg":"Повідомлення за § 36 VSBG: участі у процедурах вирішення спорів перед споживчим арбітражем не беремо","ft.made":"Дизайн-пропозиція: <a href=\"https://d-bridge.eu\">D-Bridge e.V.</a> · info@d-bridge.eu · +49 176 84918760"
+ "ft.about":"Адвокат, податковий консультант і медіатор у Вілліх-Неерзені. Наглядовий орган: Адвокатська палата Дюссельдорфа.","ft.l1":"Податкове та податково-кримінальне право","ft.l2":"Право об’єднань і фондів","ft.l3":"Притулок та перебування","ft.l4":"Право неплатоспроможності","ft.l5":"Медіація","ft.firm":"Канцелярія","ft.legal":"Правова інформація","ft.privacy":"Політика конфіденційності","ft.vsbg":"Повідомлення за § 36 VSBG: участі у процедурах вирішення спорів перед споживчим арбітражем не беремо","ft.made":"Дизайн-пропозиція: <a href=\"https://d-bridge.eu\">D-Bridge e.V.</a> · info@d-bridge.eu · +49 176 84918760"
 },
 ru:{
  "draft":"ЧЕРНОВИК · Предложение по обновлению сайта kanzlei-boochs.de · подготовлено D-Bridge e.V. · тексты и фото согласуются с канцелярией",
  "top.hours":"Пн–Пт 8:30–17:30 · приём по договорённости · возможны выезды на дом",
  "brand.sub":"Адвокат · Налоговый консультант · Медиатор","nav.services":"Отрасли права","nav.clients":"Для кого","nav.about":"Обо мне","nav.process":"Как мы работаем","nav.knowledge":"Знания","nav.contact":"Контакт",
  "cta.appointment":"Записаться на приём","cta.first":"Запросить первую консультацию","cta.services":"Посмотреть отрасли права",
- "hero.eyebrow":"Канцелярия в Виллих-Неерзене · с 2008 года",
+ "hero.eyebrow":"Юридические консультации в Виллихе · налоговые консультации в Нойсе",
  "hero.title":"Налоговое право, объединения и фонды, право пребывания – <em>с опытом 33 лет работы в налоговой администрации.</em>",
- "hero.lead":"Как бывший правительственный директор налоговой администрации Северного Рейна-Вестфалии я знаю обе стороны стола. Я представляю предпринимателей, объединения, фонды и частных лиц перед налоговой, судами и ведомствами – лично, конфиденциально и на семи языках.",
+ "hero.lead":"Ищете адвоката или налогового консультанта, который консультирует превентивно, эффективно и потому экономно, а на переговорах и в суде отстаивает ваши интересы с полной отдачей? Как бывший правительственный директор налоговой администрации NRW я знаю обе стороны стола – и консультирую лично, конфиденциально и на семи языках.",
  "hero.photonote":"ФОТО-ЗАГЛУШКА","hero.caption":"Адвокат · Налоговый консультант · Медиатор · Правительственный директор в отставке",
  "t1":"года в налоговой администрации NRW","t2":"профессиональных публикаций и книг","t3":"языков консультирования","t4":"рейтинг Google","t5":"год основания канцелярии в Виллихе",
  "sv.eyebrow":"Отрасли права","sv.title":"Чёткие специализации вместо «всего понемногу»","sv.lead":"Каждое дело получает должное внимание. Мои специализации – там, где юридические и налоговые вопросы переплетаются.",
@@ -571,12 +583,12 @@ ru:{
  "ab.lang":"Языки консультирования","tl.1":"Второй государственный экзамен; поступление на высшую службу налоговой администрации NRW","tl.2":"Докторская степень (Dr. phil.) по египтологии, Кёльнский университет","tl.3":"Завершение подготовки медиатора, FernUniversität Hagen","tl.4":"Выход на пенсию с должности правительственного директора (налоговая инспекция Нойс I)","tl.5":"Гостевая профессура в Академии государственной налоговой службы Украины, Ирпень; звание почётного профессора. Открытие канцелярии в Виллихе","tl.6":"Премия JU-Star Молодого союза Виллиха за поддержку детей и молодёжи из числа беженцев",
  "ab.books":"Избранные публикации","bk.3":"Соавтор",
  "pr.eyebrow":"Как мы работаем","pr.title":"Четыре шага к решению","pr.1.t":"Контакт","pr.1.p":"Телефон, форма или e-mail. Вы кратко описываете дело, я отвечаю в течение рабочего дня.","pr.2.t":"Первая консультация","pr.2.p":"В канцелярии, у вас дома или по видео. Выясняем обстоятельства, сроки и шансы.","pr.3.t":"Стратегия и стоимость","pr.3.p":"Вы получаете чёткую рекомендацию и прозрачный расчёт стоимости по RVG, StBVV или по договорённости.","pr.4.t":"Представительство","pr.4.p":"Я беру на себя переписку с налоговой, ведомствами и судами – вы всегда в курсе.",
- "rv.text":"«Компетентно, терпеливо и по-человечески – д-р Боохс сопровождал наше дело с большой тщательностью».","rv.src":"Отзывы Google: 5,0 из 5 звёзд · цитата-заглушка, будет заменена согласованными оригинальными отзывами",
+ "rv.text":"Клиенты оценивают канцелярию в Google на 5,0 из 5 звёзд.","rv.src":"Личное сопровождение, приём по договорённости – по желанию и у вас дома.",
  "kn.eyebrow":"Знания","kn.title":"Профессиональные статьи и руководства для скачивания","kn.lead":"Выдержки из более чем 100 публикаций в NWB, DStR, IWB, IStR и KTS – подготовлены для клиентов.","kn.1":"Налогообложение врачей и врачебных практик","kn.2":"Налогообложение домов престарелых и ухода","kn.3":"Корпоративное, инвестиционное и налоговое право Египта",
  "pa.title":"Партнёры","pa.1":"Налоговые консультанты, Нойс · совместная практика для текущего консультирования","pa.2":"Виллих · трудовое, жилищное и социальное право","pa.3":"Кёльн / Каир · немецко-арабская правовая помощь",
  "ct.eyebrow":"Контакт","ct.title":"Поговорим о вашем деле","ct.addr":"Адрес","ct.tel":"Телефон","ct.hours":"Часы","ct.hours.v":"Пн–Пт 8:30–17:30, приём по договорённости. Возможны выезды на дом в Виллих, Нойс, Крефельд и Мёнхенгладбах.","ct.map":"Карта","ct.route":"Проложить маршрут в Google Maps →","ct.mapnote":"Карта загружается только после вашего согласия (защита данных).",
  "f.name":"Имя","f.tel":"Телефон","f.mail":"E-mail","f.topic":"Отрасль права","f.o1":"Налоговое / налогово-уголовное право","f.o2":"Объединение / фонд / общественная полезность","f.o3":"Убежище / пребывание","f.o4":"Несостоятельность","f.o5":"Налоговое консультирование","f.o6":"Медиация","f.o7":"Другое","f.msg":"Ваше дело","f.file":"Документы (по желанию, PDF/JPG)","f.consent":"Я согласен(на) на хранение моих данных для обработки запроса. См. политику конфиденциальности. Поручение возникает только по отдельной договорённости.","f.send":"Отправить запрос","f.note":"Ответ, как правило, в течение рабочего дня.",
- "ft.about":"Адвокат, налоговый консультант и медиатор в Виллих-Неерзене. Член Адвокатской палаты Дюссельдорфа и Палаты налоговых консультантов Дюссельдорфа.","ft.l1":"Налоговое и налогово-уголовное право","ft.l2":"Право объединений и фондов","ft.l3":"Убежище и пребывание","ft.l4":"Право несостоятельности","ft.l5":"Медиация","ft.firm":"Канцелярия","ft.legal":"Правовая информация","ft.privacy":"Политика конфиденциальности","ft.vsbg":"Уведомление по § 36 VSBG: участия в процедурах разрешения споров перед потребительским арбитражем не принимаем","ft.made":"Дизайн-предложение: <a href=\"https://d-bridge.eu\">D-Bridge e.V.</a> · info@d-bridge.eu · +49 176 84918760"
+ "ft.about":"Адвокат, налоговый консультант и медиатор в Виллих-Неерзене. Надзорный орган: Адвокатская палата Дюссельдорфа.","ft.l1":"Налоговое и налогово-уголовное право","ft.l2":"Право объединений и фондов","ft.l3":"Убежище и пребывание","ft.l4":"Право несостоятельности","ft.l5":"Медиация","ft.firm":"Канцелярия","ft.legal":"Правовая информация","ft.privacy":"Политика конфиденциальности","ft.vsbg":"Уведомление по § 36 VSBG: участия в процедурах разрешения споров перед потребительским арбитражем не принимаем","ft.made":"Дизайн-предложение: <a href=\"https://d-bridge.eu\">D-Bridge e.V.</a> · info@d-bridge.eu · +49 176 84918760"
 }
 };
 Object.assign(T, window.T_EXTRA||{});
